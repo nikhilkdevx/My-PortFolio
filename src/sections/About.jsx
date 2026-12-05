@@ -62,6 +62,7 @@ function About() {
                 </video>
             </div>
           </div>
+          
 
           {/* RIGHT: About text and social links */}
           <div className="about__content">
